@@ -220,18 +220,20 @@ footer a:hover{color:var(--accent)}
     h+='<header class="mast"><div class="mast-top"><div><div class="eyebrow">Media Kit &middot; Audience &amp; Reach</div><h1>Observe<span>/</span>Report</h1></div>';
     h+='<div class="credits-row">'+BRAND.categories.map(function(c){return '<span class="credit-pill">'+esc(c)+'</span>';}).join('')+'</div></div>';
     h+='<div class="spec"><div><span class="label">Reporting period</span><b>'+(M.period?esc(M.period):'Last '+(M.windowDays||90)+' days')+'</b></div><div><span class="label">Last updated</span><b class="mono">'+esc(niceDate(upd))+'</b></div><div><span class="label">Website</span><b><a href="'+BRAND.site+'" target="_blank" rel="noopener">observe-report.com</a></b></div><div><span class="label">Partnerships</span><b class="contact-line"><span id="email-text">'+BRAND.email+'</span><button class="btn small" type="button" id="copy-email">Copy</button></b></div></div></header>';
+    var topPost=(M.top||[]).filter(function(t){return has(t.views);}).sort(function(a,b){return Number(b.views)-Number(a.views);})[0]||null;
+    var ig=P.filter(function(p){return p.id==='instagram';})[0]||{};
     h+='<section aria-label="Headline numbers"><div class="kpis">'
-      +kpi(compact(totF),'Combined followers',(function(n){return 'Across '+n+(n===1?' platform':' platforms');})(P.filter(function(p){return has(p.followers);}).length))
-      +kpi(compact(totV),'Social views','In the reporting period')
-      +kpi(compact(ga&&ga.users),'Website readers',ga?'Active users, '+esc(ga.window.toLowerCase()):'Google Analytics')
-      +kpi(compact(totE),'Engagements','Likes, comments, shares, saves')+'</div></section>';
+      +kpi(compact(totV),'Social views','Across '+P.filter(function(p){return has(p.views);}).length+' platforms, last '+(M.windowDays||90)+' days')
+      +kpi(topPost?compact(topPost.views):'—','Top post',topPost?'Views on a single '+esc(pName(topPost.platform))+' post':'Single post views')
+      +kpi(pct(ig.eng,ig.views),'Instagram engagement','Likes, comments, shares and saves per view')
+      +kpi(compact(ga&&ga.users),'Website readers',ga?'Active users, '+esc(ga.window.toLowerCase()):'Google Analytics')+'</div></section>';
     if(active.length){
       h+='<section>'+secHead('By Platform',M.period||'')+'<div class="scroll"><table><thead><tr><th>Platform</th><th class="n">Followers</th><th class="n">Views</th><th class="n">Engagements</th><th class="n">Eng. rate</th><th>Share of views</th></tr></thead><tbody>';
       active.forEach(function(p){var w=has(p.views)?Math.max(2,Number(p.views)/maxV*100):0;
         h+='<tr><td><div class="pname"><span class="sw" style="background:'+col(p.id)+'"></span><span><b>'+esc(p.name)+'</b><a class="handle" href="'+esc(p.url)+'" target="_blank" rel="noopener">'+esc(p.handle)+'</a></span></div></td><td class="n">'+full(p.followers)+'</td><td class="n">'+full(p.views)+'</td><td class="n">'+full(p.eng)+'</td><td class="n">'+pct(p.eng,p.views)+'</td><td><div class="share">'+(w?'<i style="width:'+(w*0.7).toFixed(1)+'%"></i><span>'+pct(p.views,totV)+'</span>':'<span>—</span>')+'</div></td></tr>';});
-      h+='</tbody><tfoot><tr><td>Total</td><td class="n">'+full(totF)+'</td><td class="n">'+full(totV)+'</td><td class="n">'+full(totE)+'</td><td class="n">'+pct(totE,totV)+'</td><td></td></tr></tfoot></table></div></section>';
+      h+='</tbody><tfoot><tr><td>Total</td><td class="n">'+full(totF)+'</td><td class="n">'+full(totV)+'</td><td class="n">'+full(totE)+'</td><td class="n"></td><td></td></tr></tfoot></table></div></section>';
     }
-    if(HIST.length){h+='<section>'+secHead('Views by Month','All social platforms')+'<div class="chart-wrap"><div class="legend" id="legend"></div><div class="chart" id="chart"></div><details><summary>View as table</summary><div class="scroll" id="htable"></div></details></div></section>';}
+    if(HIST.length){h+='<section>'+secHead('Views by Month',(function(){var ids=PLAT.filter(function(p){return HIST.some(function(m){return has(m[p.id]);});}).map(function(p){return p.name;});return ids.length===active.length?'All social platforms':ids.join(' and ');})())+'<div class="chart-wrap"><div class="legend" id="legend"></div><div class="chart" id="chart"></div><details><summary>View as table</summary><div class="scroll" id="htable"></div></details></div></section>';}
     var top=(M.top||[]).filter(function(t){return t.title||has(t.views);}).sort(function(a,b){return (Number(b.views)||0)-(Number(a.views)||0);});
     if(top.length){h+='<section>'+secHead('Top Performing Work','Views per post')+'<div class="top">';
       top.forEach(function(t){var tag=t.url?'a':'div';h+='<'+tag+' class="card"'+(t.url?' href="'+esc(t.url)+'" target="_blank" rel="noopener"':'')+'><div class="card-cat"><span class="sw" style="background:'+col(t.platform)+'"></span>'+esc(pName(t.platform))+'</div><span class="score-badge">'+full(t.views)+' views</span><h3 class="card-title">'+esc(t.title)+'</h3><div class="card-meta"><span>Brian J.</span><span>'+(t.date?esc(niceDate(t.date)):'')+'</span></div></'+tag+'>';});
@@ -247,7 +249,7 @@ footer a:hover{color:var(--accent)}
       h+='<section>'+secHead('Audience','Website and platform insights')+'<div class="boxes"><div class="box"><h3>Top locations</h3><p>'+loc+'</p></div><div class="box"><h3>Core age range</h3><p>'+esc(au.ages||'—')+'</p></div><div class="box"><h3>Gender split</h3><p>'+esc(au.gender||'—')+'</p></div></div>'+(au.note?'<p class="note" style="margin-top:1rem">'+esc(au.note)+'</p>':(A.instagram&&(A.instagram.age||A.instagram.gender)?'<p class="note" style="margin-top:1rem">Age and gender from Instagram followers. Locations from website readers.</p>':''))+'</section>';
     }
     h+='</main><div class="method"><div class="label" style="margin-bottom:.5rem">How these numbers are collected</div><p class="note" style="margin:0">Website, YouTube and Instagram figures update automatically every day from Google Analytics 4, the YouTube Data API and the Instagram API. Other platforms come from each platform’s own analytics (Reddit post insights, Threads Insights, TikTok Studio, X Analytics). Platform figures cover the reporting period shown at the top. Top performing work shows each post’s total views. Views count every time a post or page was shown. Engagement rate is engagements divided by views.</p></div>';
-    h+='<footer><div>&copy; '+new Date().getFullYear()+' Observe/Report &nbsp;&middot;&nbsp; Written by Brian J. &nbsp;&middot;&nbsp; Independent field testing</div><a href="https://www.instagram.com/observe.report.actual/" target="_blank" rel="noopener">Follow on Instagram &nbsp;@observe.report.actual</a></footer>';
+    h+='<footer><div>&copy; '+new Date().getFullYear()+' Observe/Report &nbsp;&middot;&nbsp; Written by Brian J.</div><a href="https://www.instagram.com/observe.report.actual/" target="_blank" rel="noopener">Follow on Instagram &nbsp;@observe.report.actual</a></footer>';
     app.innerHTML=h;
     if(HIST.length) drawChart(HIST);
     var ce=document.getElementById('copy-email');
