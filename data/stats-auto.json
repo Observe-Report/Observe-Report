@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-29T18:40:28Z",
+ "updated": "2026-11-30T23:22:29Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 392,
-  "views": 630,
-  "sessions": 493,
-  "avgEngagementSec": 59,
+  "users": 400,
+  "views": 638,
+  "sessions": 501,
+  "avgEngagementSec": 58,
   "sources": [
    {
     "name": "(direct)",
-    "value": 298
+    "value": 301
    },
    {
     "name": "reddit.com",
-    "value": 65
+    "value": 67
    },
    {
     "name": "google",
-    "value": 38
+    "value": 40
    },
    {
     "name": "duckduckgo",
@@ -33,30 +33,30 @@
     "value": 14
    },
    {
-    "name": "facebook.com",
+    "name": "m.facebook.com",
     "value": 11
    },
    {
-    "name": "m.facebook.com",
-    "value": 9
+    "name": "facebook.com",
+    "value": 10
    }
   ],
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 254
+    "value": 253
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 211
+    "value": 216
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 34
+    "value": 39
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
-    "value": 31
+    "value": 32
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 310
+    "value": 312
    },
    {
     "name": "Germany",
@@ -130,21 +130,21 @@
    },
    {
     "month": "2026-11",
-    "users": 119,
-    "views": 182
+    "users": 130,
+    "views": 196
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 16521,
+  "totalViews": 16793,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3689,
-  "reach": 2916,
+  "views": 3655,
+  "reach": 2918,
   "engagements": 156,
   "monthly": [
    {
@@ -176,7 +176,7 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1335,
+    "views": 1337,
     "date": "2026-09-16"
    },
    {
@@ -188,14 +188,14 @@
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 431,
+    "views": 434,
     "date": "2026-10-31"
    }
   ],
   "age": [
    {
     "name": "35-44",
-    "value": 43
+    "value": 42
    },
    {
     "name": "25-34",
@@ -221,7 +221,7 @@
   "gender": [
    {
     "name": "M",
-    "value": 88
+    "value": 87
    },
    {
     "name": "U",
@@ -231,6 +231,7 @@
     "name": "F",
     "value": 14
    }
-  ]
+  ],
+  "tokenRefreshed": "2026-11-30"
  }
 }
