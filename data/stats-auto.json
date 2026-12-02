@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-30T23:22:29Z",
+ "updated": "2026-12-02T07:56:47Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 400,
-  "views": 638,
-  "sessions": 501,
-  "avgEngagementSec": 58,
+  "users": 399,
+  "views": 605,
+  "sessions": 491,
+  "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 301
+    "value": 300
    },
    {
     "name": "reddit.com",
@@ -18,15 +18,11 @@
    },
    {
     "name": "google",
-    "value": 40
+    "value": 39
    },
    {
     "name": "duckduckgo",
     "value": 17
-   },
-   {
-    "name": "ig",
-    "value": 16
    },
    {
     "name": "chatgpt.com",
@@ -37,60 +33,64 @@
     "value": 11
    },
    {
-    "name": "facebook.com",
+    "name": "ig",
     "value": 10
+   },
+   {
+    "name": "facebook.com",
+    "value": 9
    }
   ],
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 253
+    "value": 245
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 216
+    "value": 210
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 39
+    "value": 41
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
-    "value": 32
+    "value": 34
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
-    "value": 15
-   },
-   {
-    "name": "UPLIFT V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 14
+    "value": 13
    },
    {
     "name": "UPLIFT QuadZen Standing Desk Review: A Standing Desk That Actually Looks Like a Table\u2026In a Good Way | Observe/Report",
-    "value": 10
+    "value": 12
    },
    {
     "name": "DOXA SUB 300 Professional Review: The Watch I\u2019ve Wanted Since I Was a Kid | Observe/Report",
     "value": 9
+   },
+   {
+    "name": "Logitech G604 Review: The Mouse Logitech Should Never Have Discontinued \u2014 Observe/Report",
+    "value": 7
    }
   ],
   "countries": [
    {
     "name": "United States",
-    "value": 312
-   },
-   {
-    "name": "Germany",
-    "value": 12
+    "value": 310
    },
    {
     "name": "China",
     "value": 11
    },
    {
+    "name": "Germany",
+    "value": 11
+   },
+   {
     "name": "United Kingdom",
-    "value": 10
+    "value": 11
    },
    {
     "name": "Canada",
@@ -130,27 +130,28 @@
    },
    {
     "month": "2026-11",
-    "users": 130,
-    "views": 196
+    "users": 138,
+    "views": 209
+   },
+   {
+    "month": "2026-12",
+    "users": 2,
+    "views": 7
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 16793,
+  "totalViews": 17043,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3655,
-  "reach": 2918,
-  "engagements": 156,
+  "views": 3651,
+  "reach": 2921,
+  "engagements": 158,
   "monthly": [
-   {
-    "month": "2026-05",
-    "views": 9793
-   },
    {
     "month": "2026-06",
     "views": 5154
@@ -170,13 +171,17 @@
    {
     "month": "2026-10",
     "views": 642
+   },
+   {
+    "month": "2026-11",
+    "views": 618
    }
   ],
   "top": [
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1337,
+    "views": 1340,
     "date": "2026-09-16"
    },
    {
@@ -188,7 +193,7 @@
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 434,
+    "views": 435,
     "date": "2026-10-31"
    }
   ],
@@ -231,7 +236,6 @@
     "name": "F",
     "value": 14
    }
-  ],
-  "tokenRefreshed": "2026-11-30"
+  ]
  }
 }
