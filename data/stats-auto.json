@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-02T07:56:47Z",
+ "updated": "2026-12-03T12:33:21Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 399,
-  "views": 605,
-  "sessions": 491,
+  "users": 405,
+  "views": 610,
+  "sessions": 496,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 300
+    "value": 303
    },
    {
     "name": "reddit.com",
-    "value": 67
+    "value": 69
    },
    {
     "name": "google",
-    "value": 39
+    "value": 37
    },
    {
     "name": "duckduckgo",
@@ -26,7 +26,7 @@
    },
    {
     "name": "chatgpt.com",
-    "value": 14
+    "value": 15
    },
    {
     "name": "m.facebook.com",
@@ -44,7 +44,7 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 245
+    "value": 247
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
@@ -52,7 +52,7 @@
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 41
+    "value": 42
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
@@ -72,21 +72,21 @@
    },
    {
     "name": "Logitech G604 Review: The Mouse Logitech Should Never Have Discontinued \u2014 Observe/Report",
-    "value": 7
+    "value": 9
    }
   ],
   "countries": [
    {
     "name": "United States",
-    "value": 310
+    "value": 313
    },
    {
     "name": "China",
-    "value": 11
+    "value": 13
    },
    {
     "name": "Germany",
-    "value": 11
+    "value": 12
    },
    {
     "name": "United Kingdom",
@@ -135,21 +135,21 @@
    },
    {
     "month": "2026-12",
-    "users": 2,
-    "views": 7
+    "users": 10,
+    "views": 16
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 17043,
+  "totalViews": 17187,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3651,
-  "reach": 2921,
+  "views": 3655,
+  "reach": 2924,
   "engagements": 158,
   "monthly": [
    {
@@ -181,13 +181,13 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1340,
+    "views": 1341,
     "date": "2026-09-16"
    },
    {
     "title": "I tried to make this desk wobble, no light taps here. Full height, carpet underneath, full",
     "url": "https://www.instagram.com/reel/DdSsVAlhXqb/",
-    "views": 876,
+    "views": 877,
     "date": "2026-09-15"
    },
    {
