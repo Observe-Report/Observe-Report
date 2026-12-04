@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T12:33:21Z",
+ "updated": "2026-12-04T19:00:23Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 405,
-  "views": 610,
-  "sessions": 496,
+  "users": 404,
+  "views": 608,
+  "sessions": 494,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 303
+    "value": 302
    },
    {
     "name": "reddit.com",
@@ -18,7 +18,7 @@
    },
    {
     "name": "google",
-    "value": 37
+    "value": 36
    },
    {
     "name": "duckduckgo",
@@ -48,7 +48,7 @@
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 210
+    "value": 208
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 313
+    "value": 312
    },
    {
     "name": "China",
@@ -142,14 +142,14 @@
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 17187,
+  "totalViews": 17282,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3655,
-  "reach": 2924,
+  "views": 3653,
+  "reach": 2912,
   "engagements": 158,
   "monthly": [
    {
@@ -181,13 +181,13 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1341,
+    "views": 1342,
     "date": "2026-09-16"
    },
    {
     "title": "I tried to make this desk wobble, no light taps here. Full height, carpet underneath, full",
     "url": "https://www.instagram.com/reel/DdSsVAlhXqb/",
-    "views": 877,
+    "views": 879,
     "date": "2026-09-15"
    },
    {
@@ -200,11 +200,11 @@
   "age": [
    {
     "name": "35-44",
-    "value": 42
+    "value": 43
    },
    {
     "name": "25-34",
-    "value": 31
+    "value": 30
    },
    {
     "name": "45-54",
