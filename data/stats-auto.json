@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05T18:45:48Z",
+ "updated": "2026-12-06T18:42:42Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 404,
-  "views": 609,
-  "sessions": 496,
+  "users": 403,
+  "views": 610,
+  "sessions": 497,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 302
+    "value": 301
    },
    {
     "name": "reddit.com",
@@ -18,7 +18,7 @@
    },
    {
     "name": "google",
-    "value": 37
+    "value": 39
    },
    {
     "name": "duckduckgo",
@@ -52,7 +52,7 @@
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 42
+    "value": 43
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 312
+    "value": 311
    },
    {
     "name": "China",
@@ -136,20 +136,20 @@
    {
     "month": "2026-12",
     "users": 13,
-    "views": 19
+    "views": 21
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 17483,
+  "totalViews": 17613,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3654,
-  "reach": 2908,
+  "views": 3655,
+  "reach": 2911,
   "engagements": 158,
   "monthly": [
    {
@@ -181,7 +181,7 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1343,
+    "views": 1344,
     "date": "2026-09-16"
    },
    {
