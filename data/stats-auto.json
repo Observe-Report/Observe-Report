@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:42:42Z",
+ "updated": "2026-12-07T23:48:01Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
@@ -142,14 +142,14 @@
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 17613,
+  "totalViews": 17748,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3655,
-  "reach": 2911,
+  "views": 3658,
+  "reach": 2915,
   "engagements": 158,
   "monthly": [
    {
@@ -181,7 +181,7 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1344,
+    "views": 1348,
     "date": "2026-09-16"
    },
    {
@@ -193,7 +193,7 @@
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 436,
+    "views": 437,
     "date": "2026-10-31"
    }
   ],
@@ -236,6 +236,7 @@
     "name": "F",
     "value": 15
    }
-  ]
+  ],
+  "tokenRefreshed": "2026-12-07"
  }
 }
