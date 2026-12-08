@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-07T23:48:01Z",
+ "updated": "2026-12-08T21:55:40Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 403,
-  "views": 610,
-  "sessions": 497,
+  "users": 410,
+  "views": 629,
+  "sessions": 507,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 301
+    "value": 307
    },
    {
     "name": "reddit.com",
@@ -18,11 +18,11 @@
    },
    {
     "name": "google",
-    "value": 39
+    "value": 41
    },
    {
     "name": "duckduckgo",
-    "value": 17
+    "value": 18
    },
    {
     "name": "chatgpt.com",
@@ -44,7 +44,7 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 246
+    "value": 256
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
@@ -52,7 +52,7 @@
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 43
+    "value": 45
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
@@ -78,11 +78,11 @@
   "countries": [
    {
     "name": "United States",
-    "value": 311
+    "value": 316
    },
    {
     "name": "China",
-    "value": 13
+    "value": 15
    },
    {
     "name": "Germany",
@@ -135,21 +135,21 @@
    },
    {
     "month": "2026-12",
-    "users": 13,
-    "views": 21
+    "users": 23,
+    "views": 43
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 17748,
+  "totalViews": 17891,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3658,
-  "reach": 2915,
+  "views": 3666,
+  "reach": 2917,
   "engagements": 158,
   "monthly": [
    {
@@ -181,19 +181,19 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1348,
+    "views": 1354,
     "date": "2026-09-16"
    },
    {
     "title": "I tried to make this desk wobble, no light taps here. Full height, carpet underneath, full",
     "url": "https://www.instagram.com/reel/DdSsVAlhXqb/",
-    "views": 879,
+    "views": 883,
     "date": "2026-09-15"
    },
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 437,
+    "views": 438,
     "date": "2026-10-31"
    }
   ],
@@ -236,7 +236,6 @@
     "name": "F",
     "value": 15
    }
-  ],
-  "tokenRefreshed": "2026-12-07"
+  ]
  }
 }
