@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-08T21:55:40Z",
+ "updated": "2026-12-10T00:52:03Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 410,
-  "views": 629,
-  "sessions": 507,
+  "users": 412,
+  "views": 631,
+  "sessions": 510,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 307
+    "value": 308
    },
    {
     "name": "reddit.com",
@@ -22,7 +22,7 @@
    },
    {
     "name": "duckduckgo",
-    "value": 18
+    "value": 19
    },
    {
     "name": "chatgpt.com",
@@ -44,7 +44,7 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 256
+    "value": 258
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 316
+    "value": 318
    },
    {
     "name": "China",
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 23,
-    "views": 43
+    "users": 25,
+    "views": 45
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 17891,
+  "totalViews": 18015,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3666,
-  "reach": 2917,
-  "engagements": 158,
+  "views": 3669,
+  "reach": 2921,
+  "engagements": 156,
   "monthly": [
    {
     "month": "2026-06",
@@ -181,7 +181,7 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1354,
+    "views": 1358,
     "date": "2026-09-16"
    },
    {
