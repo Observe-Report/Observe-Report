@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-10T00:52:03Z",
+ "updated": "2026-12-11T03:22:02Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 412,
-  "views": 631,
-  "sessions": 510,
+  "users": 414,
+  "views": 636,
+  "sessions": 516,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 308
+    "value": 313
    },
    {
     "name": "reddit.com",
@@ -18,7 +18,7 @@
    },
    {
     "name": "google",
-    "value": 41
+    "value": 43
    },
    {
     "name": "duckduckgo",
@@ -33,18 +33,18 @@
     "value": 11
    },
    {
-    "name": "ig",
-    "value": 10
+    "name": "facebook.com",
+    "value": 9
    },
    {
-    "name": "facebook.com",
+    "name": "ig",
     "value": 9
    }
   ],
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 258
+    "value": 260
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
@@ -52,7 +52,7 @@
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 45
+    "value": 48
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
@@ -60,7 +60,7 @@
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
-    "value": 13
+    "value": 12
    },
    {
     "name": "UPLIFT QuadZen Standing Desk Review: A Standing Desk That Actually Looks Like a Table\u2026In a Good Way | Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 318
+    "value": 319
    },
    {
     "name": "China",
@@ -135,21 +135,21 @@
    },
    {
     "month": "2026-12",
-    "users": 25,
-    "views": 45
+    "users": 30,
+    "views": 55
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 18015,
+  "totalViews": 18097,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3669,
-  "reach": 2921,
+  "views": 3657,
+  "reach": 2924,
   "engagements": 156,
   "monthly": [
    {
@@ -181,19 +181,19 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1358,
+    "views": 1363,
     "date": "2026-09-16"
    },
    {
     "title": "I tried to make this desk wobble, no light taps here. Full height, carpet underneath, full",
     "url": "https://www.instagram.com/reel/DdSsVAlhXqb/",
-    "views": 883,
+    "views": 884,
     "date": "2026-09-15"
    },
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 438,
+    "views": 439,
     "date": "2026-10-31"
    }
   ],
