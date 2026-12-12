@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-11T03:22:02Z",
+ "updated": "2026-12-12T03:19:01Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 414,
-  "views": 636,
-  "sessions": 516,
-  "avgEngagementSec": 60,
+  "users": 418,
+  "views": 642,
+  "sessions": 521,
+  "avgEngagementSec": 59,
   "sources": [
    {
     "name": "(direct)",
-    "value": 313
+    "value": 316
    },
    {
     "name": "reddit.com",
@@ -18,7 +18,7 @@
    },
    {
     "name": "google",
-    "value": 43
+    "value": 44
    },
    {
     "name": "duckduckgo",
@@ -30,7 +30,7 @@
    },
    {
     "name": "m.facebook.com",
-    "value": 11
+    "value": 12
    },
    {
     "name": "facebook.com",
@@ -44,15 +44,15 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 260
+    "value": 264
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 209
+    "value": 210
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 48
+    "value": 49
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
@@ -78,11 +78,11 @@
   "countries": [
    {
     "name": "United States",
-    "value": 319
+    "value": 322
    },
    {
     "name": "China",
-    "value": 15
+    "value": 17
    },
    {
     "name": "Germany",
@@ -90,7 +90,7 @@
    },
    {
     "name": "United Kingdom",
-    "value": 11
+    "value": 10
    },
    {
     "name": "Canada",
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 30,
-    "views": 55
+    "users": 35,
+    "views": 62
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 18097,
+  "totalViews": 18248,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3657,
-  "reach": 2924,
-  "engagements": 156,
+  "views": 3665,
+  "reach": 2921,
+  "engagements": 129,
   "monthly": [
    {
     "month": "2026-06",
@@ -181,19 +181,19 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1363,
+    "views": 1366,
     "date": "2026-09-16"
    },
    {
     "title": "I tried to make this desk wobble, no light taps here. Full height, carpet underneath, full",
     "url": "https://www.instagram.com/reel/DdSsVAlhXqb/",
-    "views": 884,
+    "views": 885,
     "date": "2026-09-15"
    },
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 439,
+    "views": 441,
     "date": "2026-10-31"
    }
   ],
