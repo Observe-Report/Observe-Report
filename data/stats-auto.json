@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T03:19:01Z",
+ "updated": "2026-12-13T01:58:52Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 418,
+  "users": 417,
   "views": 642,
-  "sessions": 521,
+  "sessions": 520,
   "avgEngagementSec": 59,
   "sources": [
    {
@@ -44,7 +44,7 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 264
+    "value": 265
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
@@ -56,7 +56,7 @@
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
-    "value": 34
+    "value": 33
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 322
+    "value": 321
    },
    {
     "name": "China",
@@ -135,21 +135,21 @@
    },
    {
     "month": "2026-12",
-    "users": 35,
-    "views": 62
+    "users": 36,
+    "views": 65
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 18248,
+  "totalViews": 18323,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 129,
-  "views": 3665,
-  "reach": 2921,
+  "views": 3667,
+  "reach": 2926,
   "engagements": 129,
   "monthly": [
    {
@@ -181,13 +181,13 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1366,
+    "views": 1367,
     "date": "2026-09-16"
    },
    {
     "title": "I tried to make this desk wobble, no light taps here. Full height, carpet underneath, full",
     "url": "https://www.instagram.com/reel/DdSsVAlhXqb/",
-    "views": 885,
+    "views": 886,
     "date": "2026-09-15"
    },
    {
