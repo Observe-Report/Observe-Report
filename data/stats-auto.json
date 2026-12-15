@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-14T01:51:58Z",
+ "updated": "2026-12-15T07:37:17Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 418,
-  "views": 644,
-  "sessions": 522,
+  "users": 415,
+  "views": 645,
+  "sessions": 523,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 316
+    "value": 315
    },
    {
     "name": "reddit.com",
@@ -18,7 +18,7 @@
    },
    {
     "name": "google",
-    "value": 45
+    "value": 47
    },
    {
     "name": "duckduckgo",
@@ -30,7 +30,7 @@
    },
    {
     "name": "m.facebook.com",
-    "value": 12
+    "value": 14
    },
    {
     "name": "ig",
@@ -38,25 +38,25 @@
    },
    {
     "name": "bing",
-    "value": 7
+    "value": 8
    }
   ],
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 263
+    "value": 269
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 211
+    "value": 203
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 49
+    "value": 50
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
-    "value": 33
+    "value": 34
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 322
+    "value": 316
    },
    {
     "name": "China",
@@ -94,7 +94,7 @@
    },
    {
     "name": "Canada",
-    "value": 5
+    "value": 6
    }
   ],
   "monthly": [
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 40,
-    "views": 70
+    "users": 47,
+    "views": 87
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 18470,
+  "totalViews": 18654,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
-  "followers": 130,
-  "views": 3544,
-  "reach": 2817,
-  "engagements": 126,
+  "followers": 131,
+  "views": 2146,
+  "reach": 1657,
+  "engagements": 99,
   "monthly": [
    {
     "month": "2026-06",
@@ -181,20 +181,20 @@
    {
     "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
     "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1373,
+    "views": 1377,
     "date": "2026-09-16"
-   },
-   {
-    "title": "I tried to make this desk wobble, no light taps here. Full height, carpet underneath, full",
-    "url": "https://www.instagram.com/reel/DdSsVAlhXqb/",
-    "views": 887,
-    "date": "2026-09-15"
    },
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
     "views": 442,
     "date": "2026-10-31"
+   },
+   {
+    "title": "The ProArt PA27JCV Can 27 inches replace 34?  Has 5K earned its place? Read the full revie",
+    "url": "https://www.instagram.com/reel/DgMITMoOD5y/",
+    "views": 205,
+    "date": "2026-11-26"
    }
   ],
   "age": [
@@ -216,7 +216,7 @@
    },
    {
     "name": "18-24",
-    "value": 11
+    "value": 12
    },
    {
     "name": "65+",
@@ -230,13 +230,12 @@
    },
    {
     "name": "U",
-    "value": 27
+    "value": 28
    },
    {
     "name": "F",
     "value": 15
    }
-  ],
-  "tokenRefreshed": "2026-12-14"
+  ]
  }
 }
