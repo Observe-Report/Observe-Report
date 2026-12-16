@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-16T04:43:55Z",
+ "updated": "2026-12-16T19:54:26Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 415,
-  "views": 645,
-  "sessions": 523,
+  "users": 429,
+  "views": 664,
+  "sessions": 540,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 315
+    "value": 328
    },
    {
     "name": "reddit.com",
-    "value": 72
+    "value": 74
    },
    {
     "name": "google",
-    "value": 47
+    "value": 49
    },
    {
     "name": "duckduckgo",
-    "value": 19
+    "value": 20
    },
    {
     "name": "chatgpt.com",
@@ -33,30 +33,34 @@
     "value": 14
    },
    {
-    "name": "ig",
-    "value": 9
+    "name": "bing",
+    "value": 8
    },
    {
-    "name": "bing",
+    "name": "ig",
     "value": 8
    }
   ],
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 269
+    "value": 271
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 203
+    "value": 204
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 50
+    "value": 52
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
-    "value": 34
+    "value": 35
+   },
+   {
+    "name": "ASUS ProArt Display 5K PA27JCV Review: More Than Just a Pretty Picture | Observe/Report",
+    "value": 17
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
@@ -69,16 +73,12 @@
    {
     "name": "UPLIFT QuadZen Standing Desk Review: A Standing Desk That Actually Looks Like a Table\u2026In a Good Way | Observe/Report",
     "value": 12
-   },
-   {
-    "name": "DOXA SUB 300 Professional Review: The Watch I\u2019ve Wanted Since I Was a Kid | Observe/Report",
-    "value": 9
    }
   ],
   "countries": [
    {
     "name": "United States",
-    "value": 316
+    "value": 322
    },
    {
     "name": "China",
@@ -86,7 +86,7 @@
    },
    {
     "name": "Germany",
-    "value": 13
+    "value": 14
    },
    {
     "name": "United Kingdom",
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 47,
-    "views": 87
+    "users": 62,
+    "views": 107
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 18764,
+  "totalViews": 18827,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 131,
-  "views": 2147,
-  "reach": 1657,
-  "engagements": 99,
+  "views": 1636,
+  "reach": 1189,
+  "engagements": 90,
   "monthly": [
    {
     "month": "2026-06",
