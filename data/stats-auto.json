@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:37:17Z",
+ "updated": "2026-12-16T04:43:55Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
@@ -142,13 +142,13 @@
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 18654,
+  "totalViews": 18764,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 131,
-  "views": 2146,
+  "views": 2147,
   "reach": 1657,
   "engagements": 99,
   "monthly": [
@@ -179,12 +179,6 @@
   ],
   "top": [
    {
-    "title": "Little details like noise add up fast when you\u2019re working from home full-time. You can see",
-    "url": "https://www.instagram.com/reel/DdWk-_VN71w/",
-    "views": 1377,
-    "date": "2026-09-16"
-   },
-   {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
     "views": 442,
@@ -195,12 +189,18 @@
     "url": "https://www.instagram.com/reel/DgMITMoOD5y/",
     "views": 205,
     "date": "2026-11-26"
+   },
+   {
+    "title": "The finish sold me before the specs did. Satin, not glossy and wet-looking, so the walnut ",
+    "url": "https://www.instagram.com/reel/DdbyY33BAGP/",
+    "views": 204,
+    "date": "2026-09-18"
    }
   ],
   "age": [
    {
     "name": "35-44",
-    "value": 43
+    "value": 44
    },
    {
     "name": "25-34",
@@ -226,7 +226,7 @@
   "gender": [
    {
     "name": "M",
-    "value": 87
+    "value": 88
    },
    {
     "name": "U",
