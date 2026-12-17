@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-16T19:54:26Z",
+ "updated": "2026-12-17T16:30:06Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 429,
-  "views": 664,
-  "sessions": 540,
-  "avgEngagementSec": 60,
+  "users": 430,
+  "views": 668,
+  "sessions": 544,
+  "avgEngagementSec": 61,
   "sources": [
    {
     "name": "(direct)",
-    "value": 328
+    "value": 332
    },
    {
     "name": "reddit.com",
@@ -38,13 +38,13 @@
    },
    {
     "name": "ig",
-    "value": 8
+    "value": 7
    }
   ],
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 271
+    "value": 270
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
@@ -60,7 +60,7 @@
    },
    {
     "name": "ASUS ProArt Display 5K PA27JCV Review: More Than Just a Pretty Picture | Observe/Report",
-    "value": 17
+    "value": 18
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 62,
-    "views": 107
+    "users": 64,
+    "views": 113
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 18827,
+  "totalViews": 18857,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
-  "followers": 131,
-  "views": 1636,
-  "reach": 1189,
-  "engagements": 90,
+  "followers": 130,
+  "views": 1476,
+  "reach": 1070,
+  "engagements": 83,
   "monthly": [
    {
     "month": "2026-06",
@@ -191,10 +191,10 @@
     "date": "2026-11-26"
    },
    {
-    "title": "The finish sold me before the specs did. Satin, not glossy and wet-looking, so the walnut ",
-    "url": "https://www.instagram.com/reel/DdbyY33BAGP/",
-    "views": 204,
-    "date": "2026-09-18"
+    "title": "@doxawatchesofficial it\u2019s a wonderful piece. I appreciate the chance to have time with it!",
+    "url": "https://www.instagram.com/reel/Df8ZUcQBDEd/",
+    "views": 168,
+    "date": "2026-11-20"
    }
   ],
   "age": [
