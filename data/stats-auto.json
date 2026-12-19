@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-18T16:13:01Z",
+ "updated": "2026-12-19T15:27:14Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 436,
-  "views": 676,
-  "sessions": 551,
+  "users": 439,
+  "views": 681,
+  "sessions": 555,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 338
+    "value": 341
    },
    {
     "name": "reddit.com",
@@ -18,7 +18,7 @@
    },
    {
     "name": "google",
-    "value": 48
+    "value": 49
    },
    {
     "name": "duckduckgo",
@@ -44,7 +44,7 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 269
+    "value": 270
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
@@ -52,7 +52,7 @@
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 52
+    "value": 54
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 326
+    "value": 328
    },
    {
     "name": "China",
@@ -86,7 +86,7 @@
    },
    {
     "name": "Germany",
-    "value": 14
+    "value": 15
    },
    {
     "name": "United Kingdom",
@@ -135,21 +135,21 @@
    },
    {
     "month": "2026-12",
-    "users": 73,
-    "views": 124
+    "users": 76,
+    "views": 129
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 18961,
+  "totalViews": 19090,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
-  "followers": 130,
-  "views": 1467,
-  "reach": 1066,
+  "followers": 131,
+  "views": 1465,
+  "reach": 1061,
   "engagements": 82,
   "monthly": [
    {
