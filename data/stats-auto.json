@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19T15:27:14Z",
+ "updated": "2026-12-20T15:40:25Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 439,
+  "users": 438,
   "views": 681,
   "sessions": 555,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 341
+    "value": 340
    },
    {
     "name": "reddit.com",
@@ -18,7 +18,7 @@
    },
    {
     "name": "google",
-    "value": 49
+    "value": 50
    },
    {
     "name": "duckduckgo",
@@ -44,15 +44,15 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 270
+    "value": 267
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 205
+    "value": 206
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 54
+    "value": 55
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
@@ -60,7 +60,7 @@
    },
    {
     "name": "ASUS ProArt Display 5K PA27JCV Review: More Than Just a Pretty Picture | Observe/Report",
-    "value": 22
+    "value": 23
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
@@ -78,11 +78,11 @@
   "countries": [
    {
     "name": "United States",
-    "value": 328
+    "value": 326
    },
    {
     "name": "China",
-    "value": 17
+    "value": 18
    },
    {
     "name": "Germany",
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 76,
-    "views": 129
+    "users": 78,
+    "views": 132
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 19090,
+  "totalViews": 19122,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 131,
-  "views": 1465,
-  "reach": 1061,
-  "engagements": 82,
+  "views": 1458,
+  "reach": 1059,
+  "engagements": 81,
   "monthly": [
    {
     "month": "2026-06",
@@ -204,7 +204,7 @@
    },
    {
     "name": "25-34",
-    "value": 29
+    "value": 30
    },
    {
     "name": "45-54",
@@ -226,7 +226,7 @@
   "gender": [
    {
     "name": "M",
-    "value": 87
+    "value": 88
    },
    {
     "name": "U",
