@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T15:40:25Z",
+ "updated": "2026-12-21T19:47:49Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 438,
+  "users": 437,
   "views": 681,
-  "sessions": 555,
+  "sessions": 556,
   "avgEngagementSec": 60,
   "sources": [
    {
     "name": "(direct)",
-    "value": 340
+    "value": 341
    },
    {
     "name": "reddit.com",
@@ -48,7 +48,7 @@
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 206
+    "value": 207
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 326
+    "value": 324
    },
    {
     "name": "China",
@@ -135,21 +135,21 @@
    },
    {
     "month": "2026-12",
-    "users": 78,
-    "views": 132
+    "users": 80,
+    "views": 135
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 19122,
+  "totalViews": 19286,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 131,
-  "views": 1458,
-  "reach": 1059,
+  "views": 1455,
+  "reach": 1060,
   "engagements": 81,
   "monthly": [
    {
@@ -181,7 +181,7 @@
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 442,
+    "views": 443,
     "date": "2026-10-31"
    },
    {
@@ -236,6 +236,7 @@
     "name": "F",
     "value": 15
    }
-  ]
+  ],
+  "tokenRefreshed": "2026-12-21"
  }
 }
