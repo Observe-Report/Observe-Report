@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-21T19:47:49Z",
+ "updated": "2026-12-22T17:31:30Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 437,
-  "views": 681,
-  "sessions": 556,
-  "avgEngagementSec": 60,
+  "users": 413,
+  "views": 653,
+  "sessions": 529,
+  "avgEngagementSec": 55,
   "sources": [
    {
     "name": "(direct)",
-    "value": 341
+    "value": 320
    },
    {
     "name": "reddit.com",
-    "value": 76
+    "value": 70
    },
    {
     "name": "google",
-    "value": 50
+    "value": 48
    },
    {
     "name": "duckduckgo",
@@ -34,7 +34,7 @@
    },
    {
     "name": "bing",
-    "value": 9
+    "value": 11
    },
    {
     "name": "secureserver.titan.email",
@@ -48,7 +48,7 @@
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 207
+    "value": 178
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -60,7 +60,7 @@
    },
    {
     "name": "ASUS ProArt Display 5K PA27JCV Review: More Than Just a Pretty Picture | Observe/Report",
-    "value": 23
+    "value": 24
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 324
+    "value": 301
    },
    {
     "name": "China",
@@ -94,7 +94,7 @@
    },
    {
     "name": "Canada",
-    "value": 7
+    "value": 6
    }
   ],
   "monthly": [
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 80,
-    "views": 135
+    "users": 82,
+    "views": 138
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 19286,
+  "totalViews": 19463,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 131,
-  "views": 1455,
-  "reach": 1060,
-  "engagements": 81,
+  "views": 1451,
+  "reach": 1061,
+  "engagements": 79,
   "monthly": [
    {
     "month": "2026-06",
@@ -236,7 +236,6 @@
     "name": "F",
     "value": 15
    }
-  ],
-  "tokenRefreshed": "2026-12-21"
+  ]
  }
 }
