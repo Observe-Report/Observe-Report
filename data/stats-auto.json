@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T17:31:30Z",
+ "updated": "2026-12-23T17:13:45Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 413,
-  "views": 653,
-  "sessions": 529,
-  "avgEngagementSec": 55,
+  "users": 418,
+  "views": 656,
+  "sessions": 533,
+  "avgEngagementSec": 52,
   "sources": [
    {
     "name": "(direct)",
-    "value": 320
+    "value": 330
    },
    {
     "name": "reddit.com",
-    "value": 70
+    "value": 65
    },
    {
     "name": "google",
@@ -34,7 +34,7 @@
    },
    {
     "name": "bing",
-    "value": 11
+    "value": 10
    },
    {
     "name": "secureserver.titan.email",
@@ -44,15 +44,15 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 267
+    "value": 275
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 178
+    "value": 168
    },
    {
     "name": "Media Kit | Observe/Report",
-    "value": 55
+    "value": 56
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
@@ -60,11 +60,11 @@
    },
    {
     "name": "ASUS ProArt Display 5K PA27JCV Review: More Than Just a Pretty Picture | Observe/Report",
-    "value": 24
+    "value": 25
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
-    "value": 13
+    "value": 12
    },
    {
     "name": "Logitech G604 Review: The Mouse Logitech Should Never Have Discontinued \u2014 Observe/Report",
@@ -78,23 +78,23 @@
   "countries": [
    {
     "name": "United States",
-    "value": 301
+    "value": 296
    },
    {
     "name": "China",
-    "value": 18
+    "value": 17
    },
    {
     "name": "Germany",
-    "value": 15
+    "value": 16
+   },
+   {
+    "name": "Singapore",
+    "value": 14
    },
    {
     "name": "United Kingdom",
     "value": 10
-   },
-   {
-    "name": "Canada",
-    "value": 6
    }
   ],
   "monthly": [
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 82,
-    "views": 138
+    "users": 98,
+    "views": 156
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 19463,
+  "totalViews": 19573,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 131,
-  "views": 1451,
-  "reach": 1061,
-  "engagements": 79,
+  "views": 1440,
+  "reach": 1048,
+  "engagements": 75,
   "monthly": [
    {
     "month": "2026-06",
@@ -181,7 +181,7 @@
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 443,
+    "views": 444,
     "date": "2026-10-31"
    },
    {
