@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T17:13:45Z",
+ "updated": "2026-12-24T17:14:08Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 418,
-  "views": 656,
-  "sessions": 533,
-  "avgEngagementSec": 52,
+  "users": 408,
+  "views": 649,
+  "sessions": 525,
+  "avgEngagementSec": 51,
   "sources": [
    {
     "name": "(direct)",
-    "value": 330
+    "value": 327
    },
    {
     "name": "reddit.com",
-    "value": 65
+    "value": 62
    },
    {
     "name": "google",
@@ -44,11 +44,11 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 275
+    "value": 279
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 168
+    "value": 157
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -56,7 +56,7 @@
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
-    "value": 35
+    "value": 34
    },
    {
     "name": "ASUS ProArt Display 5K PA27JCV Review: More Than Just a Pretty Picture | Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 296
+    "value": 286
    },
    {
     "name": "China",
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 98,
-    "views": 156
+    "users": 100,
+    "views": 163
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 19573,
+  "totalViews": 19620,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 131,
-  "views": 1440,
-  "reach": 1048,
-  "engagements": 75,
+  "views": 1436,
+  "reach": 1047,
+  "engagements": 71,
   "monthly": [
    {
     "month": "2026-06",
@@ -166,7 +166,7 @@
    },
    {
     "month": "2026-09",
-    "views": 2438
+    "views": 2439
    },
    {
     "month": "2026-10",
@@ -181,7 +181,7 @@
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 444,
+    "views": 446,
     "date": "2026-10-31"
    },
    {
