@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-24T17:14:08Z",
+ "updated": "2026-12-25T17:13:30Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 408,
-  "views": 649,
-  "sessions": 525,
-  "avgEngagementSec": 51,
+  "users": 399,
+  "views": 638,
+  "sessions": 513,
+  "avgEngagementSec": 46,
   "sources": [
    {
     "name": "(direct)",
-    "value": 327
+    "value": 323
    },
    {
     "name": "reddit.com",
-    "value": 62
+    "value": 55
    },
    {
     "name": "google",
@@ -34,21 +34,21 @@
    },
    {
     "name": "bing",
-    "value": 10
+    "value": 11
    },
    {
-    "name": "secureserver.titan.email",
-    "value": 7
+    "name": "facebook.com",
+    "value": 5
    }
   ],
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 279
+    "value": 278
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 157
+    "value": 143
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -60,7 +60,7 @@
    },
    {
     "name": "ASUS ProArt Display 5K PA27JCV Review: More Than Just a Pretty Picture | Observe/Report",
-    "value": 25
+    "value": 26
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
@@ -78,23 +78,23 @@
   "countries": [
    {
     "name": "United States",
-    "value": 286
+    "value": 275
+   },
+   {
+    "name": "Germany",
+    "value": 18
    },
    {
     "name": "China",
     "value": 17
    },
    {
-    "name": "Germany",
+    "name": "Singapore",
     "value": 16
    },
    {
-    "name": "Singapore",
-    "value": 14
-   },
-   {
     "name": "United Kingdom",
-    "value": 10
+    "value": 8
    }
   ],
   "monthly": [
@@ -135,21 +135,21 @@
    },
    {
     "month": "2026-12",
-    "users": 100,
-    "views": 163
+    "users": 108,
+    "views": 173
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 19620,
+  "totalViews": 19725,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 131,
-  "views": 1436,
-  "reach": 1047,
+  "views": 1439,
+  "reach": 1044,
   "engagements": 71,
   "monthly": [
    {
@@ -181,7 +181,7 @@
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 446,
+    "views": 447,
     "date": "2026-10-31"
    },
    {
