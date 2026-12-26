@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T17:13:30Z",
+ "updated": "2026-12-26T16:18:24Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 399,
-  "views": 638,
-  "sessions": 513,
-  "avgEngagementSec": 46,
+  "users": 386,
+  "views": 626,
+  "sessions": 502,
+  "avgEngagementSec": 45,
   "sources": [
    {
     "name": "(direct)",
-    "value": 323
+    "value": 312
    },
    {
     "name": "reddit.com",
-    "value": 55
+    "value": 54
    },
    {
     "name": "google",
@@ -48,7 +48,7 @@
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 143
+    "value": 131
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 275
+    "value": 266
    },
    {
     "name": "Germany",
@@ -93,8 +93,8 @@
     "value": 16
    },
    {
-    "name": "United Kingdom",
-    "value": 8
+    "name": "Canada",
+    "value": 7
    }
   ],
   "monthly": [
@@ -135,21 +135,21 @@
    },
    {
     "month": "2026-12",
-    "users": 108,
-    "views": 173
+    "users": 109,
+    "views": 175
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 19725,
+  "totalViews": 19816,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 131,
-  "views": 1439,
-  "reach": 1044,
+  "views": 1440,
+  "reach": 1033,
   "engagements": 71,
   "monthly": [
    {
