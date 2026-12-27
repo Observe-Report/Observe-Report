@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T16:18:24Z",
+ "updated": "2026-12-27T16:57:14Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 386,
-  "views": 626,
-  "sessions": 502,
+  "users": 379,
+  "views": 624,
+  "sessions": 496,
   "avgEngagementSec": 45,
   "sources": [
    {
     "name": "(direct)",
-    "value": 312
+    "value": 306
    },
    {
     "name": "reddit.com",
@@ -44,11 +44,11 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 278
+    "value": 281
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 131
+    "value": 123
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -78,14 +78,14 @@
   "countries": [
    {
     "name": "United States",
-    "value": 266
-   },
-   {
-    "name": "Germany",
-    "value": 18
+    "value": 260
    },
    {
     "name": "China",
+    "value": 17
+   },
+   {
+    "name": "Germany",
     "value": 17
    },
    {
@@ -93,8 +93,8 @@
     "value": 16
    },
    {
-    "name": "Canada",
-    "value": 7
+    "name": "United Kingdom",
+    "value": 8
    }
   ],
   "monthly": [
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 109,
-    "views": 175
+    "users": 110,
+    "views": 181
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 19816,
+  "totalViews": 19977,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 131,
-  "views": 1440,
-  "reach": 1033,
-  "engagements": 71,
+  "views": 1448,
+  "reach": 1041,
+  "engagements": 69,
   "monthly": [
    {
     "month": "2026-06",
