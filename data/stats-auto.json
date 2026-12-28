@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-27T16:57:14Z",
+ "updated": "2026-12-28T20:47:37Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 379,
-  "views": 624,
-  "sessions": 496,
-  "avgEngagementSec": 45,
+  "users": 372,
+  "views": 614,
+  "sessions": 486,
+  "avgEngagementSec": 46,
   "sources": [
    {
     "name": "(direct)",
-    "value": 306
+    "value": 299
    },
    {
     "name": "reddit.com",
@@ -44,11 +44,11 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 281
+    "value": 279
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 123
+    "value": 117
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 260
+    "value": 256
    },
    {
     "name": "China",
@@ -142,15 +142,15 @@
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 19977,
+  "totalViews": 20105,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
-  "followers": 131,
-  "views": 1448,
-  "reach": 1041,
-  "engagements": 69,
+  "followers": 132,
+  "views": 1459,
+  "reach": 1048,
+  "engagements": 68,
   "monthly": [
    {
     "month": "2026-06",
@@ -181,19 +181,19 @@
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 447,
+    "views": 449,
     "date": "2026-10-31"
    },
    {
     "title": "The ProArt PA27JCV Can 27 inches replace 34?  Has 5K earned its place? Read the full revie",
     "url": "https://www.instagram.com/reel/DgMITMoOD5y/",
-    "views": 205,
+    "views": 207,
     "date": "2026-11-26"
    },
    {
     "title": "@doxawatchesofficial it\u2019s a wonderful piece. I appreciate the chance to have time with it!",
     "url": "https://www.instagram.com/reel/Df8ZUcQBDEd/",
-    "views": 168,
+    "views": 169,
     "date": "2026-11-20"
    }
   ],
@@ -236,6 +236,7 @@
     "name": "F",
     "value": 15
    }
-  ]
+  ],
+  "tokenRefreshed": "2026-12-28"
  }
 }
