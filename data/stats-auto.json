@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28T20:47:37Z",
+ "updated": "2026-12-29T17:56:20Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 372,
-  "views": 614,
-  "sessions": 486,
-  "avgEngagementSec": 46,
+  "users": 368,
+  "views": 607,
+  "sessions": 482,
+  "avgEngagementSec": 44,
   "sources": [
    {
     "name": "(direct)",
-    "value": 299
+    "value": 296
    },
    {
     "name": "reddit.com",
@@ -30,7 +30,7 @@
    },
    {
     "name": "m.facebook.com",
-    "value": 15
+    "value": 14
    },
    {
     "name": "bing",
@@ -44,11 +44,11 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 279
+    "value": 276
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 117
+    "value": 114
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -56,11 +56,15 @@
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
-    "value": 34
+    "value": 33
    },
    {
     "name": "ASUS ProArt Display 5K PA27JCV Review: More Than Just a Pretty Picture | Observe/Report",
-    "value": 26
+    "value": 28
+   },
+   {
+    "name": "ASUS ZenScreen Duo MB14FCD Review: Taking Your Desk Setup on the Road | Observe/Report",
+    "value": 12
    },
    {
     "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
@@ -69,16 +73,12 @@
    {
     "name": "Logitech G604 Review: The Mouse Logitech Should Never Have Discontinued \u2014 Observe/Report",
     "value": 12
-   },
-   {
-    "name": "UPLIFT QuadZen Standing Desk Review: A Standing Desk That Actually Looks Like a Table\u2026In a Good Way | Observe/Report",
-    "value": 12
    }
   ],
   "countries": [
    {
     "name": "United States",
-    "value": 256
+    "value": 253
    },
    {
     "name": "China",
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 110,
-    "views": 181
+    "users": 112,
+    "views": 186
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 20105,
+  "totalViews": 20181,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 132,
-  "views": 1459,
-  "reach": 1048,
-  "engagements": 68,
+  "views": 1451,
+  "reach": 1055,
+  "engagements": 64,
   "monthly": [
    {
     "month": "2026-06",
@@ -208,7 +208,7 @@
    },
    {
     "name": "45-54",
-    "value": 23
+    "value": 24
    },
    {
     "name": "55-64",
@@ -226,7 +226,7 @@
   "gender": [
    {
     "name": "M",
-    "value": 88
+    "value": 89
    },
    {
     "name": "U",
@@ -236,7 +236,6 @@
     "name": "F",
     "value": 15
    }
-  ],
-  "tokenRefreshed": "2026-12-28"
+  ]
  }
 }
