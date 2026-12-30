@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T17:56:20Z",
+ "updated": "2026-12-30T21:36:45Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 368,
-  "views": 607,
-  "sessions": 482,
-  "avgEngagementSec": 44,
+  "users": 362,
+  "views": 600,
+  "sessions": 476,
+  "avgEngagementSec": 43,
   "sources": [
    {
     "name": "(direct)",
-    "value": 296
+    "value": 289
    },
    {
     "name": "reddit.com",
@@ -44,11 +44,11 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 276
+    "value": 273
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 114
+    "value": 112
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -67,18 +67,22 @@
     "value": 12
    },
    {
-    "name": "Lead & Steel Pandora PB-K Micro Red Dot Sight Review: Observe/Report",
+    "name": "Logitech G604 Review: The Mouse Logitech Should Never Have Discontinued \u2014 Observe/Report",
     "value": 12
    },
    {
-    "name": "Logitech G604 Review: The Mouse Logitech Should Never Have Discontinued \u2014 Observe/Report",
+    "name": "UPLIFT QuadZen Standing Desk Review: A Standing Desk That Actually Looks Like a Table\u2026In a Good Way | Observe/Report",
     "value": 12
    }
   ],
   "countries": [
    {
     "name": "United States",
-    "value": 253
+    "value": 248
+   },
+   {
+    "name": "Singapore",
+    "value": 18
    },
    {
     "name": "China",
@@ -87,10 +91,6 @@
    {
     "name": "Germany",
     "value": 17
-   },
-   {
-    "name": "Singapore",
-    "value": 16
    },
    {
     "name": "United Kingdom",
@@ -135,22 +135,22 @@
    },
    {
     "month": "2026-12",
-    "users": 112,
-    "views": 186
+    "users": 114,
+    "views": 189
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 20181,
+  "totalViews": 20386,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 132,
-  "views": 1451,
-  "reach": 1055,
-  "engagements": 64,
+  "views": 1454,
+  "reach": 1062,
+  "engagements": 62,
   "monthly": [
    {
     "month": "2026-06",
