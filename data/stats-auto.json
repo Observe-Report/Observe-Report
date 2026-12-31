@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-30T21:36:45Z",
+ "updated": "2026-12-31T17:51:55Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 362,
-  "views": 600,
-  "sessions": 476,
-  "avgEngagementSec": 43,
+  "users": 353,
+  "views": 587,
+  "sessions": 463,
+  "avgEngagementSec": 42,
   "sources": [
    {
     "name": "(direct)",
-    "value": 289
+    "value": 281
    },
    {
     "name": "reddit.com",
-    "value": 54
+    "value": 52
    },
    {
     "name": "google",
@@ -22,7 +22,7 @@
    },
    {
     "name": "duckduckgo",
-    "value": 20
+    "value": 19
    },
    {
     "name": "chatgpt.com",
@@ -44,11 +44,11 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 273
+    "value": 264
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 112
+    "value": 109
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -56,7 +56,7 @@
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
-    "value": 33
+    "value": 32
    },
    {
     "name": "ASUS ProArt Display 5K PA27JCV Review: More Than Just a Pretty Picture | Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 248
+    "value": 240
    },
    {
     "name": "Singapore",
@@ -90,7 +90,7 @@
    },
    {
     "name": "Germany",
-    "value": 17
+    "value": 16
    },
    {
     "name": "United Kingdom",
@@ -135,21 +135,21 @@
    },
    {
     "month": "2026-12",
-    "users": 114,
-    "views": 189
+    "users": 115,
+    "views": 190
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 20386,
+  "totalViews": 20445,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 132,
-  "views": 1454,
-  "reach": 1062,
+  "views": 1478,
+  "reach": 1068,
   "engagements": 62,
   "monthly": [
    {
@@ -181,7 +181,7 @@
    {
     "title": "A standing desk that actually looks like a table.",
     "url": "https://www.instagram.com/reel/DfJKQBIut56/",
-    "views": 449,
+    "views": 450,
     "date": "2026-10-31"
    },
    {
@@ -193,7 +193,7 @@
    {
     "title": "@doxawatchesofficial it\u2019s a wonderful piece. I appreciate the chance to have time with it!",
     "url": "https://www.instagram.com/reel/Df8ZUcQBDEd/",
-    "views": 169,
+    "views": 171,
     "date": "2026-11-20"
    }
   ],
