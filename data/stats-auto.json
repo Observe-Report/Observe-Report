@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T17:51:55Z",
+ "updated": "2027-01-01T18:10:01Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
-  "users": 353,
-  "views": 587,
-  "sessions": 463,
-  "avgEngagementSec": 42,
+  "users": 346,
+  "views": 572,
+  "sessions": 454,
+  "avgEngagementSec": 43,
   "sources": [
    {
     "name": "(direct)",
-    "value": 281
+    "value": 274
    },
    {
     "name": "reddit.com",
@@ -18,7 +18,7 @@
    },
    {
     "name": "google",
-    "value": 48
+    "value": 47
    },
    {
     "name": "duckduckgo",
@@ -30,7 +30,7 @@
    },
    {
     "name": "m.facebook.com",
-    "value": 14
+    "value": 13
    },
    {
     "name": "bing",
@@ -44,11 +44,11 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 264
+    "value": 254
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 109
+    "value": 106
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -78,7 +78,7 @@
   "countries": [
    {
     "name": "United States",
-    "value": 240
+    "value": 235
    },
    {
     "name": "Singapore",
@@ -142,20 +142,16 @@
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 20445,
+  "totalViews": 20583,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 132,
-  "views": 1478,
-  "reach": 1068,
-  "engagements": 62,
+  "views": 1476,
+  "reach": 1069,
+  "engagements": 61,
   "monthly": [
-   {
-    "month": "2026-06",
-    "views": 5154
-   },
    {
     "month": "2026-07",
     "views": 3375
@@ -170,11 +166,15 @@
    },
    {
     "month": "2026-10",
-    "views": 642
+    "views": 643
    },
    {
     "month": "2026-11",
     "views": 618
+   },
+   {
+    "month": "2026-12",
+    "views": 230
    }
   ],
   "top": [
