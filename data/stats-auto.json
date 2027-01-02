@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-01T18:10:01Z",
+ "updated": "2027-01-02T16:53:37Z",
  "windowDays": 90,
  "ga4": {
   "window": "Last 90 days",
   "users": 346,
   "views": 572,
   "sessions": 454,
-  "avgEngagementSec": 43,
+  "avgEngagementSec": 42,
   "sources": [
    {
     "name": "(direct)",
-    "value": 274
+    "value": 273
    },
    {
     "name": "reddit.com",
@@ -22,7 +22,7 @@
    },
    {
     "name": "duckduckgo",
-    "value": 19
+    "value": 18
    },
    {
     "name": "chatgpt.com",
@@ -30,7 +30,7 @@
    },
    {
     "name": "m.facebook.com",
-    "value": 13
+    "value": 14
    },
    {
     "name": "bing",
@@ -44,11 +44,11 @@
   "pages": [
    {
     "name": "Observe/Report: Independent Field Testing of EDC, Tech, Tactical Gear, and Firearms",
-    "value": 254
+    "value": 256
    },
    {
     "name": "UPLIFT Desk V3 4 Leg Standing Desk Review: I Finally Have a Desk I Actually Want to Work At | Observe/Report",
-    "value": 106
+    "value": 105
    },
    {
     "name": "Media Kit | Observe/Report",
@@ -56,7 +56,7 @@
    },
    {
     "name": "Streamlight TLR-1 HL vs HLX vs TLR-7 HLX \u2014 Observe/Report",
-    "value": 32
+    "value": 31
    },
    {
     "name": "ASUS ProArt Display 5K PA27JCV Review: More Than Just a Pretty Picture | Observe/Report",
@@ -137,19 +137,24 @@
     "month": "2026-12",
     "users": 115,
     "views": 190
+   },
+   {
+    "month": "2027-01",
+    "users": 2,
+    "views": 2
    }
   ]
  },
  "youtube": {
   "subscribers": 3,
-  "totalViews": 20583,
+  "totalViews": 20631,
   "videos": 15
  },
  "instagram": {
   "username": "observe.report.actual",
   "followers": 132,
-  "views": 1476,
-  "reach": 1069,
+  "views": 1483,
+  "reach": 1073,
   "engagements": 61,
   "monthly": [
    {
@@ -187,13 +192,13 @@
    {
     "title": "The ProArt PA27JCV Can 27 inches replace 34?  Has 5K earned its place? Read the full revie",
     "url": "https://www.instagram.com/reel/DgMITMoOD5y/",
-    "views": 207,
+    "views": 208,
     "date": "2026-11-26"
    },
    {
     "title": "@doxawatchesofficial it\u2019s a wonderful piece. I appreciate the chance to have time with it!",
     "url": "https://www.instagram.com/reel/Df8ZUcQBDEd/",
-    "views": 171,
+    "views": 172,
     "date": "2026-11-20"
    }
   ],
